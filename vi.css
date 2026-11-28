@@ -1,0 +1,124 @@
+* {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+}
+
+.wrapper {
+  width: 1100px;
+  max-width: 92%;
+  margin: auto;
+  position: relative;
+}
+
+/* Navbar */
+nav {
+  width: 100%;
+  background-color: #f0f8ff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 75px;
+}
+
+.logo a {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e3a8a;
+}
+
+.menu ul {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu ul li a {
+  color: #1f2937;
+  font-weight: 600;
+  padding: 8px 14px;
+  display: inline-block;
+}
+
+.menu ul li a:hover {
+  color: #0284c7;
+  text-decoration: underline;
+}
+
+/* Tombol */
+.tbl-utama,
+.tbl-sekunder,
+.tbl-beli {
+  display: inline-block;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.tbl-utama {
+  background-color: #0284c7;
+  color: #ffffff !important;
+  padding: 10px 20px;
+  margin-top: 12px;
+}
+
+.tbl-utama:hover {
+  background-color: #f59e0b;
+  text-decoration: none !important;
+}
+
+.tbl-sekunder {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 10px 20px;
+  margin-top: 12px;
+}
+
+.tbl-sekunder:hover {
+  background-color: #f59e0b;
+}
+
+/* Hero & Section Umum */
+section {
+  padding: 50px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.kolom p {
+  margin: 12px 0;
+  line-height: 1.6;
+}
+
+.deskripsi {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1e3a8a;
+}
